@@ -61,24 +61,27 @@ const router = createBrowserRouter([
                 element: (
                     <AuthLayout authentication>
                         {" "}
-                        <Editpost/>
+                        <Editpost />
                     </AuthLayout>
                 ),
             },
             {
                 path: "/post/:slug",
-                element: <Post/>
+                element: <Post />
             }
 
 
-        ]
+        ],
     }
-])
+], {
+    basename: '/MegaBlog'
+}
+)
 createRoot(document.getElementById('root')).render(
     <Provider store={store}>
-       
-            <RouterProvider router={router}/>
-        
+
+        <RouterProvider router={router} />
+
     </Provider>
 
 )
